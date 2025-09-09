@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCAR Seguros - Cotizador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>WCAR Seguros</h1>
+        <p>Tu protección en un clic.</p>
+    </header>  <img src="logo.png" alt="Logo WCAR Seguros" class="logo">
+</header>
+
+    <main>
+        <section id="cotizador">
+            <h2>Cotiza tu seguro de auto</h2>
+            <form id="cotizar-form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required>
+
+                <label for="cedula">Cédula:</label>
+                <input type="text" id="cedula" required>
+
+                <label for="fechaNacimiento">Fecha de Nacimiento:</label>
+                <input type="date" id="fechaNacimiento" required>
+
+                <label for="placa">Placa del Vehículo:</label>
+                <input type="text" id="placa" required>
+
+                <button type="submit">Cotizar</button>
+            </form id="cotizar-form" action="https://formspree.io/f/mandvwey" method="POST">>>
+            <div id="resultado-cotizacion"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 WCAR Seguros. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+<section id="campañas">
+    <h2>Nuestras Campañas de Seguros</h2>
+    <div class="campaña-item">
+        <h3>Seguro de Vida Integral</h3>
+        <p>Protege a tus seres queridos con un plan a la medida. Ofrecemos cobertura total y beneficios exclusivos.</p>
+        <button>Ver más</button>
+    </div>
+    <div class="campaña-item">
+        <h3>Seguro de Autos VIP</h3>
+        <p>Conduce tranquilo con nuestra cobertura premium. Asistencia 24/7, auto de reemplazo y más beneficios.</p>
+        <button>Ver más</button>
+    </div>
+    <div class="campaña-item">
+        <h3>Seguro de Hogar Plus</h3>
+        <p>Asegura tu patrimonio contra robos, incendios y desastres naturales. Tu hogar merece la mejor protección.</p>
+        <button>Ver más</button>
+    </div>
+</section>
+</html>
